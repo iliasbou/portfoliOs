@@ -1,0 +1,7 @@
+services:
+  portfolio:
+    build: .
+    container_name: projectai
+    ports:
+      - "8081:80"
+    restart: unless-stopped

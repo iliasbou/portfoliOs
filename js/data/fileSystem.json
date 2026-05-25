@@ -1,0 +1,55 @@
+{
+  "root": {
+    "type": "directory",
+    "children": {
+      "home": {
+        "type": "directory",
+        "children": {
+          "elias": {
+            "type": "directory",
+            "children": {
+              "about.txt": {
+                "type": "file",
+                "content": "Elias Bougioukidis - frontend developer learning JavaScript, DOM architecture, JSON-driven data, Docker, Git, and backend-ready frontend structure."
+              },
+              "skills.txt": {
+                "type": "file",
+                "content": "HTML\nCSS\nJavaScript modules\nDOM rendering\nJSON data loading\nDocker local development\nGit / GitHub workflow"
+              },
+              "todo.txt": {
+                "type": "file",
+                "content": "1. Finish Windows 7 portfolio MVP\n2. Write README.md\n3. Commit project\n4. Push to GitHub\n5. Prepare Schoox explanation"
+              }
+            }
+          }
+        }
+      },
+      "projects": {
+        "type": "directory",
+        "children": {
+          "windows-portfolio.txt": {
+            "type": "file",
+            "content": "Windows 7 desktop-style portfolio built with HTML, CSS, JavaScript modules, JSON fake backend data, and Docker."
+          },
+          "church-name-form.txt": {
+            "type": "file",
+            "content": "Planned church form project for name submission, grammatical transformation, printing, and email sending."
+          }
+        }
+      },
+      "system": {
+        "type": "directory",
+        "children": {
+          "version.txt": {
+            "type": "file",
+            "content": "Elias Portfolio OS v0.1 MVP"
+          },
+          "architecture.txt": {
+            "type": "file",
+            "content": "Static JSON acts as fake backend data. JavaScript modules build the UI. Future backend APIs can replace JSON fetches without rewriting page components."
+          }
+        }
+      }
+    }
+  }
+}

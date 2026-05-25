@@ -1,0 +1,59 @@
+{
+  "title": "Live Chat",
+  "subtitle": "Frontend-only chat demo prepared for a future backend upgrade.",
+  "status": {
+    "label": "Frontend demo",
+    "description": "Messages are displayed locally in this browser session only. They are not sent, stored, or written back to JSON."
+  },
+  "agent": {
+    "name": "Portfolio Assistant",
+    "role": "Future support channel"
+  },
+  "input": {
+    "placeholder": "Type a message for Elias...",
+    "sendLabel": "Send"
+  },
+  "limits": {
+    "maxMessageLength": 500
+  },
+  "autoReplyDelayMs": 450,
+  "initialMessages": [
+    {
+      "sender": "agent",
+      "name": "Portfolio Assistant",
+      "text": "Hello. This is a frontend-only live chat demo. It is ready to be connected to a backend later.",
+      "time": "Now"
+    },
+    {
+      "sender": "system",
+      "name": "System",
+      "text": "No message is sent outside the browser yet.",
+      "time": "Now"
+    }
+  ],
+  "quickReplies": [
+    "How can I contact Elias?",
+    "Show me the CV",
+    "What technologies does this project use?",
+    "Is this chat connected to a backend?"
+  ],
+  "autoReplies": [
+    {
+      "match": ["contact", "email", "phone", "call"],
+      "reply": "You can contact Elias by email at devme.gr@gmail.com or by phone at +30 690 824 8527."
+    },
+    {
+      "match": ["cv", "resume", "certificate", "react"],
+      "reply": "Open the CV app from the desktop or Start menu. It contains the text CV, CV PDF, and React certificate."
+    },
+    {
+      "match": ["technology", "technologies", "stack", "built", "project"],
+      "reply": "This portfolio uses HTML, CSS, JavaScript modules, JSON static data, localStorage for runtime preferences, and Docker for local serving."
+    },
+    {
+      "match": ["backend", "real", "send", "sent", "database", "save"],
+      "reply": "This chat is frontend-only right now. A real version needs a backend endpoint, validation, storage, spam protection, and notification delivery."
+    }
+  ],
+  "fallbackReply": "This is a frontend-only demo reply. The next production step would be connecting this UI to a backend API."
+}

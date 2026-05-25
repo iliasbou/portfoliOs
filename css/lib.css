@@ -1,0 +1,1640 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+::selection{
+    background-color: gold;
+    color: black;
+}
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+    outline: 2px solid blue;
+    outline-offset: 2px;
+}
+
+body
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>LINE HEIGHT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.lh-1      { 
+    line-height: 1;
+}
+
+.lh-12  {
+    line-height: 1.2;
+}
+
+.lh-15 { 
+    line-height: 1.5; 
+}
+
+.lh-18  {
+    line-height: 1.8; 
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>FONT WEIGHT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.bold
+{
+    font-weight: bold;
+}
+
+.normal
+{
+    font-weight: normal;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>LIST STYLE<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.list-style-none{
+    list-style-type:none;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TEXT TRANSFORM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.uppercase { 
+    text-transform: uppercase; 
+}
+.lowercase { 
+    text-transform: lowercase;
+ }
+.capitalize { 
+    text-transform: capitalize; 
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>FONT SIZE<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+
+.fs-1{
+    font-size: 10px;
+}
+.fs-2{
+    font-size: 20px;
+}
+.fs-3{
+    font-size: 30px;
+}
+.fs-4{
+    font-size: 40px;
+}
+.fs-5{
+    font-size: 50px;
+}
+.fs-6{
+    font-size: 60px;
+}
+.fs-7{
+    font-size: 70px;
+}
+.fs-8{
+    font-size: 80px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TEXT ALIGNS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.text-left{
+    text-align: left;
+}
+
+.text-right{
+    text-align: right;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-justify{
+    text-align: justify;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> TEXT DECORATIONS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.text-underline{
+    text-decoration: underline;
+}
+
+.text-none{
+    text-decoration: none;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>HOVER TEXT DECORATIONS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.hover-text-underline:hover{
+    text-decoration: underline;
+}
+
+.hover-text-none:hover{
+    text-decoration: none;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TEXT COLOR<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.text-red{
+    color:red;
+}
+
+.text-gray{
+    color: gray;
+}
+
+.text-blue{
+    color: blue;
+}
+.text-white
+{
+    color: white;
+}
+
+.text-black
+{
+    color: black;
+}
+
+.text-silver
+{
+    color: silver;
+}
+
+.text-teal
+{
+    color:teal;
+}
+.text-purple
+{
+    color: purple;
+}
+
+.text-gold
+{
+    
+    color: gold;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> HOVER TEXT COLORS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.hover-text-black:hover{
+    transition:0.6s ;
+    color:rgba(30, 30, 30, 0.7);
+}
+
+.hover-text-red:hover{
+    transition:0.6s ;
+    color:rgba(243, 33, 33, 0.7);
+}
+
+.hover-text-white:hover{
+    transition:0.6s ;
+    color:rgba(255, 255, 255, 0.7);
+}
+
+.hover-text-silver:hover{
+    transition:0.6s ;
+    color:rgba(210, 210, 210, 0.7);
+}
+
+.hover-text-gray:hover{
+    transition:0.6s ;
+    color:rgba(79, 79, 79, 0.7);
+}
+
+.hover-text-blue:hover{
+    transition:0.6s ;
+    color:rgba(4, 54, 255, 0.7);
+}
+.hover-text-gold:hover{
+    transition: 0.6s;
+    color:rgba(255 , 215, 0, 0.5);
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>SHADOWS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.box-shadow-down
+{
+    box-shadow: 0px 4px 8px rgba(55, 55, 55, 0.7);
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>BACKGROUND COLORS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.transparent
+{
+    background-color: transparent;
+}
+
+.bg-gray{
+    background-color:gray;
+}
+
+.bg-blue{
+    background-color:blue;
+}
+.bg-red{
+    background-color: red;
+}
+
+.bg-purple
+{
+    background-color: purple;
+}
+
+.bg-green
+{
+    background-color: green;
+}
+
+.bg-black
+{
+    background-color: black;
+}
+
+.bg-white
+{
+    background-color: white;
+}
+
+.bg-silver
+{
+    background-color: silver;
+}
+
+.bg-teal
+{
+    background-color: teal;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>BORDERS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.border-none{
+    border: none;
+}
+
+.border
+{
+    border:1px solid black;
+}
+
+.borderr{
+    border: 1px solid red;
+}
+
+.border-white{
+    border:1px solid white;
+}
+
+.border-silver{
+    border:1px solid silver;
+}
+
+.border-gray{
+    border:1px solid gray;
+}
+
+.border-blue{
+    border:1px solid blue;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>BORDER BOTTOM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.border-bottom-black{
+    border-bottom:1px solid black;
+}
+
+.border-bottom-red{
+    border-bottom:1px solid red;
+}
+
+.border-bottom-white{
+    border-bottom:1px solid white;
+}
+
+.border-bottom-silver{
+    border-bottom:1px solid silver;
+}
+
+.border-bottom-gray{
+    border-bottom:1px solid gray;
+}
+
+.border-bottom-blue{
+    border-bottom:1px solid blue;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>BORDER RADIUS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.radius-4{
+    border-radius: 4px;
+}
+
+.radius-8{
+    border-radius: 8px;
+}
+
+.radius-12{
+    border-radius: 12px;
+}
+.radius-24
+{
+    border-radius: 24px;
+}
+.radius-50{
+    border-radius: 50%;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>OBJECT FIT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.object-cover{
+    object-fit:cover;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>OUTLINE<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.outline-none{
+    outline:none;
+}
+
+.focus-ring-base {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    transition: outline-color 0.2s ease;
+}
+
+.focus-ring-blue:focus-visible {
+    outline: 2px solid blue;
+    outline-offset: 2px;
+}
+
+.focus-ring-red:focus-visible {
+    outline: 2px solid red; 
+    outline-offset: 2px;
+}
+
+.focus-ring-green:focus-visible {
+    outline: 2px solid green;
+    outline-offset: 2px;
+}
+
+.focus-ring-white:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
+}
+
+.focus-ring-black:focus-visible {
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+
+
+.focus-ring-inset:focus-visible {
+    outline-offset: -2px; 
+}
+
+.focus-ring-thick:focus-visible {
+    outline-width: 4px;
+}
+
+.focus-ring-none:focus-visible {
+    outline: none;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>OVERFLOW<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.overflow-hidden{
+    overflow: hidden;
+}
+
+.overflow-visible{
+    overflow: visible;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>OPACITY<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.opacity-0{
+    opacity: 0;
+}
+
+.opacity-1{
+    opacity: 0.1;
+}
+.opacity-2{
+    opacity: 0.2;
+}
+
+.opacity-3{
+    opacity: 0.3;
+}
+
+.opacity-4{
+    opacity: 0.4;
+}
+
+.opacity-5{
+    opacity: 0.5;
+}
+
+.opacity-6{
+    opacity: 0.6;
+}
+
+.opacity-7{
+    opacity: 0.7;
+}
+.opacity-8{
+    opacity: 0.8;
+}
+
+.opacity-9{
+    opacity: 0.9;
+}
+.opacity-10{
+    opacity: 1;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>HOVER OPACITY<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.hover-opacity-0:hover{
+    opacity: 0;
+    transition: 1s;
+}
+
+.hover-opacity-1:hover{
+    opacity: 0.1;
+    transition: 1s;
+}
+.hover-opacity-2:hover{
+    opacity: 0.2;
+    transition: 1s;
+}
+
+.hover-opacity-3:hover{
+    opacity: 0.3;
+    transition: 1s;
+}
+
+.hover-opacity-4:hover{
+    opacity: 0.4;
+    transition: 1s;
+}
+
+.hover-opacity-5:hover{
+    opacity: 0.5;
+    transition: 1s;
+}
+
+.hover-opacity-6:hover{
+    opacity: 0.6;
+    transition: 1s;
+}
+
+.hover-opacity-7:hover{
+    opacity: 0.7;
+    transition: 1s;
+}
+.hover-opacity-8:hover{
+    opacity: 0.8;
+    transition: 1s;
+}
+
+.hover-opacity-9:hover{
+    opacity: 0.9;
+    transition: 1s;
+}
+.hover-opacity-10:hover{
+    opacity: 1;
+    transition: 1s;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>GAPS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.gap-1 { 
+    gap: 10px;
+}
+.gap-2 { 
+    gap: 20px; 
+}
+.gap-3 { 
+    gap: 30px;
+ }
+.gap-4 { 
+    gap: 40px; 
+}
+.gap-5 { 
+    gap: 50px; 
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ROW GAPS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.rgap-1{
+    gap: 10px 0px;
+}
+
+.rgap-2{
+    gap: 20px 0px;
+}
+
+.rgap-3{
+    gap: 30px 0px;
+}
+
+.rgap-4{
+    gap: 40px 0px;
+}
+
+.rgap-5{
+    gap: 50px 0px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> COLUMN GAPS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.cgap-1{
+    gap: 0px 10px;
+}
+
+.cgap-2{
+    gap: 0px 20px;
+}
+
+.cgap-3{
+    gap: 0px 30px;
+}
+
+.cgap-4{
+    gap: 0px 40px;
+}
+
+.cgap-5{
+    gap: 0px 50px;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>DISPLAYS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.d-block{
+    display: block;
+}
+
+.d-none{
+    display: none;
+}
+.d-inline{
+    display: inline;
+}
+
+.d-inline-block{
+    display: inline-block;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>FLEX<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.i-flex-center{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+.i-flex{
+    display: inline-flex;
+}
+
+.flex{
+    display: flex;
+}
+
+.flex-column{
+    display: flex;
+    flex-direction: column;
+}
+.col
+{
+    flex:1;
+}
+
+.col-1
+{
+    flex:10%;
+}
+
+.col-2
+{
+    flex:20%;
+}
+
+.col-3
+{
+    flex:30%;
+}
+
+.col-4
+{
+    flex:40%;
+}
+
+.col-5
+{
+    flex:50%;
+}
+
+.col-6
+{
+    flex:60%;
+}
+
+.col-7
+{
+    flex:70%;
+}
+
+.col-8
+{
+    flex:80%;
+}
+
+.col-9
+{
+    flex:90%;
+}
+
+.col-10
+{
+    flex:100%;
+}
+.flex-wrap {
+    flex-wrap: wrap;
+ }
+.flex-nowrap { 
+    flex-wrap: nowrap;
+ }
+.flex-wrap-reverse { 
+    flex-wrap: wrap-reverse; 
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>GRID<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.grid{
+    display: grid;
+}
+.i-grid{
+    display: inline-grid;
+}
+.template-5{
+    grid-template-columns: 20% 20% 20% 20% 20%;
+}
+
+.template-4{
+    grid-template-columns: 25% 25% 25% 25%;
+}
+
+.template-3{
+    grid-template-columns: 33.33% 33.33% 33.33%;
+}
+
+.template-2{
+    grid-template-columns: 50% 50%;
+}
+
+.template-70-30{
+    grid-template-columns: 70% 30%;
+}
+
+.template-30-70{
+    grid-template-columns: 30% 70%;
+}
+
+.template-1{
+    grid-template-columns: 100%;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>JUSTIFY ALIGNS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.space-around{
+    justify-content: space-around;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.jcenter{
+    justify-content: center;
+}
+
+.jflex-start{
+    justify-content: flex-start;
+}
+
+.jflex-end{
+    justify-content: flex-end;
+}
+
+.acenter{
+    align-items: center;
+}
+
+.aflex-start{
+    align-items: flex-start;
+}
+
+.aflex-end{
+    align-items: flex-end;
+}
+
+.flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING TO X AXIS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+/* Horizontal Padding (left + right) */
+.px-1 { 
+    padding-left: 10px; 
+    padding-right: 10px;
+}
+.px-2 { 
+    padding-left: 20px; 
+    padding-right: 20px;
+}
+.px-3 {
+     padding-left: 30px; 
+     padding-right: 30px; 
+}
+.px-4 { 
+    padding-left: 40px;
+    padding-right: 40px;
+ }
+.px-5 { 
+    padding-left: 50px; 
+    padding-right: 50px;
+}
+
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING TO Y AXIS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.py-1 {
+    padding-top: 10px; 
+    padding-bottom: 10px; 
+    }
+.py-2 { 
+    padding-top: 20px; 
+    padding-bottom: 20px;
+ }
+.py-3 { 
+    padding-top: 30px; 
+    padding-bottom: 30px;
+ }
+.py-4 { 
+    padding-top: 40px; 
+    padding-bottom: 40px; 
+}
+.py-5 { 
+    padding-top: 50px;
+    padding-bottom: 50px;
+    }
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.p-0{
+    padding: 0;
+}
+
+.p-1
+{
+    padding: 10px;
+}
+
+
+.p-2
+{
+    padding: 20px;
+}
+
+
+.p-3
+{
+    padding: 30px;
+}
+
+
+.p-4
+{
+    padding: 40px;
+}
+.p-5
+{
+    padding: 50px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING TOP<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.pt-1{
+    padding-top: 10px;
+}
+
+.pt-2{
+    padding-top: 20px;
+}
+
+.pt-3
+{
+    padding-top: 30px;
+}
+
+.pt-4
+{
+    padding-top: 40px;
+}
+
+.pt-5
+{
+    padding-top: 50px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING RIGHT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.pr-1
+{
+    padding-right: 10px;
+}
+
+.pr-2
+{
+    padding-right: 20px;
+}
+
+.pr-3
+{
+    padding-right: 30px;
+}
+
+.pr-4
+{
+    padding-right: 40px;
+}
+
+.pr-5
+{
+    padding-right: 50px;
+}
+
+.pr-18{
+    padding-right: 180px;
+}
+
+.pr-28{
+    padding-right: 280px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING LEFT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.pl-1
+{
+    padding-left: 10px;
+}
+
+.pl-2
+{
+    padding-left: 20px;
+}
+
+.pl-3
+{
+    padding-left: 30px;
+}
+
+.pl-4
+{
+    padding-left: 40px;
+}
+
+.pl-5
+{
+    padding-left: 50px;
+}
+.pl-18{
+    padding-left: 180px;
+}
+
+.pl-28{
+    padding-left: 280px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>PADDING BOTTOM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.pb-1
+{
+    padding-bottom: 10px;
+}
+
+.pb-2
+{
+    padding-bottom: 20px;
+}
+
+.pb-3
+{
+    padding-bottom: 30px;
+}
+
+.pb-4
+{
+    padding-bottom: 40px;
+}
+
+.pb-5
+{
+    padding-bottom: 50px;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN TO X AXIS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.mx-1 { 
+    margin-left: 10px; 
+    margin-right: 10px; 
+}
+.mx-2 {
+    margin-left: 20px; 
+    margin-right: 20px; 
+}
+.mx-3 { 
+    margin-left: 30px; 
+    margin-right: 30px; 
+}
+.mx-4 { 
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.mx-5 { 
+    margin-left: 50px; 
+    margin-right: 50px; 
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN TO Y AXIS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.my-1 {
+    margin-top: 10px; 
+    margin-bottom: 10px; 
+    }
+.my-2 { 
+    margin-top: 20px; 
+    margin-bottom: 20px; 
+}
+.my-3 { 
+    margin-top: 30px; 
+    margin-bottom: 30px; 
+}
+.my-4 { 
+    margin-top: 40px; 
+    margin-bottom: 40px; 
+}
+.my-5 { 
+    margin-top: 50px; 
+    margin-bottom: 50px; 
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.m-0{
+    margin: 0;
+}
+
+.m-1
+{
+    margin: 10px;
+}
+
+.m-2
+{
+    margin: 20px;
+}
+
+.m-3
+{
+    margin: 30px;
+}
+
+.m-4
+{
+    margin: 40px;
+}
+
+.m-5
+{
+    margin: 50px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN TOP<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+
+.mt-1
+{
+    margin-top: 10px;
+}
+
+
+.mt-2
+{
+    margin-top: 20px;
+}
+
+
+.mt-3
+{
+    margin-top: 30px;
+}
+
+
+.mt-4
+{
+    margin-top: 40px;
+}
+
+.mt-5
+{
+    margin-top: 50px;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN RIGHT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.mr-5{
+    margin-right: 5px;
+}
+
+.mr-1
+{
+    margin-right: 10px;
+}
+
+.mr-2
+{
+    margin-right: 20px;
+}
+
+.mr-3
+{
+    margin-right: 30px;
+}
+
+.mr-4
+{
+    margin-right: 40px;
+}
+
+.mr-50
+{
+    margin-right: 50px;
+}
+.mr-18{
+    margin-right: 180px;
+}
+
+.mr-28{
+    margin-right: 280px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN LEFT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.ml-5{
+    margin-left: 5px;
+}
+
+.ml-1
+{
+    margin-left: 10px;
+}
+
+.ml-2
+{
+    margin-left: 20px;
+}
+
+.ml-3
+{
+    margin-left: 30px;
+}
+
+.ml-4
+{
+    margin-left: 40px;
+}
+
+.ml-50
+{
+    margin-left: 50px;
+}
+
+.ml-18{
+    margin-left: 180px;
+}
+
+.ml-28{
+    margin-left: 280px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MARGIN BOTTOM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.mb-1
+{
+    margin-bottom: 10px;
+}
+
+
+.mb-2
+{
+    margin-bottom: 20px;
+}
+
+
+.mb-3
+{
+    margin-bottom: 30px;
+}
+
+.mb-4
+{
+    margin-bottom: 40px;
+}
+
+.mb-5
+{
+    margin-bottom: 50px;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>VISIBILITY<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.visibility-hidden{
+    visibility: hidden;
+}
+
+.visibility-visible{
+    visibility: visible;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>POSITIONS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.relative{
+    position: relative;
+}
+
+.absolute{
+    position: absolute;
+}
+
+.fixed{
+    position: fixed;
+}
+
+.sticky{
+    position: sticky;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TOP LEFT RIGHT BOTTOM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.top-left
+{
+    top:10px;
+    left:10px;
+}
+
+.top-right
+{
+    top:10px;
+    right:10px;
+}
+
+.bottom-left
+{
+    bottom:10px;
+    left:10px;
+}
+
+.bottom-right
+{
+    bottom:10px;
+    right:10px;
+}
+
+.center
+{
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TOP<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.top-0{
+    top:0px;
+}
+
+.top-10{
+    top: 10px;
+}
+
+.top-12{
+    top:-12px;
+}
+
+.top-50{
+    top: 50%;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>LEFT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.left-0{
+    left:0;
+}
+
+.left-10{
+    left: 10px;
+}
+
+.left-50{
+    left:50%;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>RIGHT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.right-0{
+    right:0;
+}
+
+.right-10{
+    right: 10px;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>BOTTOM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.bottom-0{
+    bottom:0;
+}
+
+.bottom-10{
+    bottom: 10px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TRANSFORM<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.translate-0-50{
+    transform: translate(0,-50%);
+}
+
+.translate-50-0{
+    transform: translate(-50%,0);
+}
+
+.translate-50{
+    transform: translate(-50%,-50%);
+}
+
+.scale-1{
+    transform: scale(1.1);
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TRANSFORM HOVER<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+.scale:hover{
+    transform: scale(1.05);
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TRANSITIONS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.transition-5{
+    transition: 0.5s;
+}
+
+.transition-1{
+    transition: 1s;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>WIDTHS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.width-20{
+    width: 20px;
+}
+
+.width-25{
+    width: 25px;
+}
+
+.width-30{
+    width: 30px;
+}
+
+.width-44{
+    width: 44px;
+}
+
+.width-50{
+    width: 50px;
+}
+
+.width-80{
+    width: 80px;
+}
+
+.width-100{
+    width: 100px;
+}
+
+.width-150{
+    width: 150px;
+}
+
+.width-full{
+    width: 100%;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>HEIGHT<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.height-20{
+    height: 20px;
+}
+
+.height-25{
+    height: 25px;
+}
+
+.height-30{
+    height: 30px;
+}
+
+.height-44{
+    height: 44px;
+}
+
+.height-50{
+    height: 50px;
+}
+
+.height-80{
+    height: 80px;
+}
+
+.height-100{
+    height: 100px;
+}
+
+.height-150{
+    height: 150px;
+}
+
+.height-250{
+    height: 250px;
+}
+.height-full{
+    height: 100%;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>IMAGE WIDTHS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+img.full-width
+{
+    width: 100%;
+}
+
+img.icon-25
+{
+    width: 25px;
+    height: 25px;
+}
+
+img.icon-45
+{
+    width: 45px;
+    height: 45px;
+}
+
+img.icon-75
+{
+    width: 75px;
+    height: 75px;
+}
+
+img.icon-150
+{
+    width: 150px;
+    height: 150px;
+}
+img.icon-full
+{
+    width: 100%;
+    height: 100%;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>NOWRAP<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.whitespace-nowrap { 
+    white-space: nowrap;
+ }
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>JS CLASSES<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.active{
+    font-weight: bold;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>CURSOR<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.cursor-pointer { 
+    cursor: pointer;
+ }
+.cursor-default { 
+    cursor: default; 
+}
+.cursor-not-allowed { 
+    cursor: not-allowed; 
+}
+
+.pointer-none { 
+    pointer-events: none;
+ }
+
+.pointer-auto {
+    pointer-events: auto;
+ }
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Z INDEX<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.z-0 { 
+    z-index: 0;
+ }
+.z-10 { 
+    z-index: 10; 
+}
+.z-20 { 
+    z-index: 20; 
+}
+.z-30 { 
+    z-index: 30; 
+}
+.z-40 { 
+    z-index: 40;
+ }
+.z-50 { 
+    z-index: 50; 
+}
+.z-auto { 
+    z-index: auto; 
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>TOUCH TARGET<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.touch-target {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>SCREEN READERS ONLY<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>ANIMATIONS<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.fadeIn{
+    animation-name: fadeIn;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+
+@keyframes fadeIn {
+
+    0%{
+        opacity: 0;
+    }
+
+    100%{
+        opacity: 1;
+    }
+    
+}
+
+.fadeOut{
+    animation-name: fadeOut;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+
+@keyframes fadeOut {
+
+    0%{
+        opacity: 1;
+    }
+
+    100%{
+        opacity: 0;
+    }
+    
+}
+
+.bounce{
+    animation-name: bounce;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+
+@keyframes bounce {
+
+    0%{
+        transform: scale(1);
+    }
+
+    25%{
+        transform: scale(1.1);
+    }
+
+    50%{
+        transform: scale(1);
+    }
+
+    75%{
+        transform: scale(1.1);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+    
+}
+
+.zoomin{
+    animation-name: zoomin;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+
+@keyframes zoomin {
+
+    0%{
+        transform: scale(0);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+    
+}
+
+.zoomout{
+    animation-name: zoomout;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+
+@keyframes zoomout {
+
+    0%{
+        transform: scale(1);
+    }
+
+    100%{
+        transform: scale(0);
+    }
+    
+}
+
+.fadeleft{
+    animation-name: fadeLeft;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+
+@keyframes fadeLeft {
+
+    0%{
+        left:-1000px
+    }
+
+    100%{
+        left:0;
+    }
+    
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>HAMBURGER<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+.hamburger .line{
+    background-color: black;
+    margin:3px 0;
+    height: 3px;
+    width: 24px;
+}
+
+.dots{
+    display: flex;
+}
+
+.dots .dot{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin:0 3px;
+    border:1px solid black;
+    background-color: rgb(228, 228, 228);
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>MEDIA<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+@media (max-width:650px){
+    .template-5,
+    .template-4,
+    .template-30-70,
+    .template-3,
+    .template-2,
+    .template-70-30{
+        grid-template-columns: 100%;
+    }
+}

@@ -1,0 +1,126 @@
+{
+  "documents": {
+    "title": "Documents",
+    "intro": "Simulated user documents stored in the static JSON file system and public assets directory.",
+    "sections": [
+      {
+        "title": "Current location",
+        "items": [
+          "/home/elias"
+        ]
+      },
+      {
+        "title": "Available files",
+        "items": [
+          "about.txt",
+          "skills.txt",
+          "todo.txt",
+          "Elias_Bougioukidis_CV.pdf",
+          "React_Certificate.pdf"
+        ]
+      },
+      {
+        "title": "Terminal shortcuts",
+        "items": [
+          "cd /home/elias",
+          "ls",
+          "cat about.txt",
+          "cat skills.txt"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Open CV",
+        "href": "assets/cv/Elias_Bougioukidis_CV.pdf"
+      },
+      {
+        "label": "Open React Certificate",
+        "href": "assets/cv/React_Certificate.pdf"
+      }
+    ]
+  },
+  "pictures": {
+    "title": "Pictures",
+    "intro": "Static wallpaper entries used by the portfolio desktop environment.",
+    "sections": [
+      {
+        "title": "Available wallpapers",
+        "items": [
+          "Windows 7 Aero",
+          "Ice Landscape",
+          "Aero Sky",
+          "Characters",
+          "Blue Architecture"
+        ]
+      }
+    ],
+    "paragraphs": [
+      "Open the Wallpapers app to change the active desktop background."
+    ]
+  },
+  "computer": {
+    "title": "Computer",
+    "intro": "Simulated computer view for the JSON-backed portfolio file system.",
+    "sections": [
+      {
+        "title": "Root folders",
+        "items": [
+          "/home",
+          "/projects",
+          "/system"
+        ]
+      },
+      {
+        "title": "Useful commands",
+        "items": [
+          "cd /",
+          "tree /",
+          "find / txt",
+          "cat /system/architecture.txt"
+        ]
+      }
+    ]
+  },
+  "control-panel": {
+    "title": "Control Panel",
+    "intro": "Read-only system settings for the portfolio desktop MVP.",
+    "sections": [
+      {
+        "title": "Available settings",
+        "items": [
+          "Appearance: handled by the Wallpapers app",
+          "Window behavior: drag, minimize, maximize, restore, and close",
+          "Data source: static JSON files loaded by JavaScript modules",
+          "Persistence: localStorage for runtime user preferences"
+        ]
+      }
+    ],
+    "paragraphs": [
+      "This is not a real operating system control panel. It is a portfolio UI surface that presents controlled project settings."
+    ]
+  },
+  "help": {
+    "title": "Help and Support",
+    "intro": "Basic usage notes for Elias Portfolio OS.",
+    "sections": [
+      {
+        "title": "Desktop",
+        "items": [
+          "Click an icon to open a window.",
+          "Drag windows from the title bar.",
+          "Use the taskbar button to minimize or restore a window.",
+          "Use Start menu search to find portfolio apps."
+        ]
+      },
+      {
+        "title": "Terminal commands",
+        "items": [
+          "help, pwd, ls, cd, cat, clear, whoami, date, echo, history",
+          "tree, find, grep, head, tail, wc, stat, file",
+          "uname, hostname, id, groups, env, printenv, basename, dirname"
+        ]
+      }
+    ]
+  }
+}

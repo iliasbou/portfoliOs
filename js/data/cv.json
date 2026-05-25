@@ -1,0 +1,62 @@
+{
+  "name": "Elias Bougioukidis",
+  "location": "Thessaloniki, Greece",
+  "phone": "+30 690 824 8527",
+  "email": "devme.gr@gmail.com",
+  "profile": "Responsible and practical individual with 4 years of hands-on experience in vehicle electrical systems through a private workshop environment. Currently studying Backend Development at SAEK Delta 360. Strong technical mindset, problem-solving ability, and experience working in structured, team-based settings. Communicates in English and Russian.",
+  "experience": [
+    {
+      "role": "Assistant Vehicle Electrician",
+      "company": "Private Family Workshop",
+      "location": "Thessaloniki",
+      "period": "2020–2024",
+      "items": [
+        "Assisted in diagnosing and repairing vehicle electrical systems",
+        "Installed and maintained wiring, lighting, and electronic components",
+        "Used diagnostic tools and workshop equipment safely",
+        "Followed technical procedures accurately",
+        "Maintained organized and clean working environment",
+        "Worked closely with senior technician in daily operations"
+      ]
+    }
+  ],
+  "education": [
+    "High School Diploma — 2023",
+    "Backend Development Studies — SAEK Delta 360, ongoing",
+    "React Fundamentals Seminar — 10 hours"
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript modules",
+    "DOM rendering",
+    "JSON data loading",
+    "Docker local development",
+    "Git / GitHub workflow",
+    "Basic electrical troubleshooting",
+    "Equipment handling and maintenance",
+    "Technical problem-solving",
+    "Team collaboration",
+    "Fast learner",
+    "Responsible and organized"
+  ],
+  "languages": [
+    "Greek — Native",
+    "English — B1",
+    "Russian — Conversational"
+  ],
+  "additional": [
+    "Driver’s License Category B",
+    "Available for full-time employment in 2026"
+  ],
+  "documents": [
+    {
+      "label": "Open CV PDF",
+      "path": "assets/cv/Elias_Bougioukidis_CV.pdf"
+    },
+    {
+      "label": "Open React Certificate",
+      "path": "assets/cv/React_Certificate.pdf"
+    }
+  ]
+}

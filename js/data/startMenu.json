@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "avatar": "E",
+    "username": "Elias Portfolio",
+    "subtitle": "Frontend Desktop Environment"
+  },
+  "search": {
+    "placeholder": "Search programs and files",
+    "ariaLabel": "Search Start menu apps",
+    "emptyText": "No apps found."
+  },
+  "systemLinks": [
+    {
+      "id": "documents",
+      "label": "Documents"
+    },
+    {
+      "id": "pictures",
+      "label": "Pictures"
+    },
+    {
+      "id": "computer",
+      "label": "Computer"
+    },
+    {
+      "id": "control-panel",
+      "label": "Control Panel"
+    },
+    {
+      "id": "help",
+      "label": "Help and Support"
+    }
+  ],
+  "power": {
+    "restartLabel": "Restart",
+    "restartAriaLabel": "Restart Elias OS",
+    "shutdownLabel": "Shut down",
+    "shutdownAriaLabel": "Shut down Elias OS"
+  }
+}

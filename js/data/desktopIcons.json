@@ -1,0 +1,50 @@
+[
+  {
+    "id": "about",
+    "label": "About Me",
+    "symbol": "👤",
+    "description": "Profile, skills, and developer summary"
+  },
+  {
+    "id": "projects",
+    "label": "Projects",
+    "symbol": "📁",
+    "description": "Portfolio projects and technical stack"
+  },
+  {
+    "id": "cv",
+    "label": "CV",
+    "symbol": "📄",
+    "description": "Text CV, PDF CV, and React certificate"
+  },
+  {
+    "id": "calculator",
+    "label": "Calculator",
+    "symbol": "🧮",
+    "description": "Basic desktop calculator"
+  },
+  {
+    "id": "liveChat",
+    "label": "Live Chat",
+    "symbol": "💬",
+    "description": "Frontend chat demo prepared for backend upgrade"
+  },
+  {
+    "id": "contact",
+    "label": "Contact",
+    "symbol": "✉️",
+    "description": "Email, phone, and contact details"
+  },
+  {
+    "id": "wallpapers",
+    "label": "Wallpapers",
+    "symbol": "🖼️",
+    "description": "Desktop appearance settings"
+  },
+  {
+    "id": "terminal",
+    "label": "Terminal",
+    "symbol": "⌨️",
+    "description": "Command-line portfolio explorer"
+  }
+]

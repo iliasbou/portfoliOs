@@ -1,0 +1,7 @@
+{
+  "title": "Portfolio Desktop",
+  "message": "Use fullscreen for the best desktop experience, or continue in normal browser mode.",
+  "primaryButtonLabel": "Enter Fullscreen",
+  "secondaryButtonLabel": "Continue Windowed",
+  "errorMessage": "Fullscreen was blocked by the browser. You can continue without fullscreen."
+}

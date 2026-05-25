@@ -1,0 +1,47 @@
+[
+  {
+    "id": "windows-7-aero",
+    "name": "Windows 7 Aero",
+    "type": "image",
+    "value": "assets/wallpapers/main.jpg",
+    "size": "cover",
+    "position": "center center",
+    "repeat": "no-repeat"
+  },
+  {
+    "id": "ice-landscape",
+    "name": "Ice Landscape",
+    "type": "image",
+    "value": "assets/wallpapers/ice.jpg",
+    "size": "cover",
+    "position": "center center",
+    "repeat": "no-repeat"
+  },
+  {
+    "id": "aero-sky",
+    "name": "Aero Sky",
+    "type": "image",
+    "value": "assets/wallpapers/main2.jpg",
+    "size": "cover",
+    "position": "center center",
+    "repeat": "no-repeat"
+  },
+  {
+    "id": "characters",
+    "name": "Characters",
+    "type": "image",
+    "value": "assets/wallpapers/kids.jpg",
+    "size": "cover",
+    "position": "center center",
+    "repeat": "no-repeat"
+  },
+  {
+    "id": "blue-architecture",
+    "name": "Blue Architecture",
+    "type": "image",
+    "value": "assets/wallpapers/blue.jpg",
+    "size": "cover",
+    "position": "center center",
+    "repeat": "no-repeat"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "title": "Contact",
+  "intro": "Use these contact methods for portfolio, project, or company visit discussions.",
+  "items": [
+    {
+      "label": "Email",
+      "value": "devme.gr@gmail.com",
+      "href": "mailto:devme.gr@gmail.com"
+    },
+    {
+      "label": "Phone",
+      "value": "+30 690 824 8527",
+      "href": "tel:+306908248527"
+    },
+    {
+      "label": "GitHub",
+      "value": "github.com/iliasbou",
+      "href": "https://github.com/iliasbou"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/elias-bougioukidis",
+      "href": "https://www.linkedin.com/in/elias-bougioukidis/"
+    },
+    {
+      "label": "Location",
+      "value": "Thessaloniki, Greece",
+      "href": ""
+    }
+  ]
+  
+}

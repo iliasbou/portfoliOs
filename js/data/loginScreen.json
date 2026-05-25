@@ -1,0 +1,14 @@
+{
+  "title": "Elias Portfolio OS",
+  "subtitle": "Windows 7 portfolio ",
+  "user": {
+    "name": "Elias Bougioukidis",
+    "role": "Frontend / Backend Development Student",
+    "avatarLetter": "E"
+  },
+  "buttonLabel": "Log in",
+  "loadingLabel": "Welcome",
+  "hint": "Portfolio . Locked .",
+  "footer": "Static frontend environment · JSON-driven data · Docker local server",
+  "loginDelayMs": 950
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "windows-portfolio",
+    "title": "Windows 7 Portfolio",
+    "description": "A desktop-inspired portfolio interface where users can open reusable window components through interactive icons. Built with modular HTML, CSS, JavaScript, and JSON-driven project data.",
+    "technologies": ["HTML", "CSS", "JavaScript", "JSON", "Docker", "Git"],
+    "status": "In progress",
+    "links": {
+      "github": "https://github.com/iliasbou",
+      "live": null
+    }
+  },
+  {
+    "id": "church-website",
+    "title": "Church Website",
+    "description": "A planned form-based system where users can submit names, preview printable output, and later send transformed grammatical name data by email.",
+    "technologies": ["HTML", "CSS", "JavaScript", "PHP", "SQL", "JSON"],
+    "status": "Planned",
+    "links": {
+      "github": "https://github.com/iliasbou",
+      "live": null
+    }
+  },
+  {
+    "id": "barbershop-website",
+    "title": "The Dark Beard",
+    "description": "A professional barbershop website focused on clean structure, precise layout, and a strong visual presentation for local business branding.",
+    "technologies": ["HTML", "CSS", "Git"],
+    "status": "In progress",
+    "links": {
+      "github": "https://github.com/iliasbou/koureio",
+      "live": null
+    }
+  }
+]
